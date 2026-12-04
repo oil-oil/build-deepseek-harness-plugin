@@ -94,3 +94,6 @@ The skill needs no API key or service account. For version-sensitive work, give 
 ---
 
 Independent community notes. Not affiliated with or endorsed by DeepSeek.
+## Related reading
+
+- [《一文读懂 DeepSeek Super-agent》](https://book.oiloil.org/articles/deepseek-super-agent-architecture?utm_source=github&utm_medium=referral&utm_campaign=build-deepseek-harness-plugin-readme) — Chinese architecture notes on DeepSeek Agent & Harness on [Oil Book](https://book.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=build-deepseek-harness-plugin-readme).
